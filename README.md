@@ -2,34 +2,40 @@
 
 A secure web application that allows users to register, log in, and manage authenticated sessions. The project implements password hashing, session management, password strength validation, and protection against SQL injection attacks.
 
+Built using Node.js, Express.js, SQLite, and bcrypt.
+
 ## Features
 
-- User Registration
-- User Login Authentication
-- Password Hashing using bcrypt
-- Password Strength Indicator
-- Session Management
-- Logout Functionality
-- SQL Injection Protection
-- Responsive User Interface
+* User Registration
+* User Login Authentication
+* Secure Password Hashing using bcrypt
+* Password Strength Indicator
+* Session Management
+* Logout Functionality
+* SQL Injection Protection
+* Responsive User Interface
 
 ## Tech Stack
 
 ### Frontend
-- HTML
-- CSS
-- JavaScript
+
+* HTML
+* CSS
+* JavaScript
 
 ### Backend
-- Node.js
-- Express.js
+
+* Node.js
+* Express.js
 
 ### Database
-- SQLite
+
+* SQLite
 
 ### Security
-- bcrypt
-- express-session
+
+* bcrypt
+* express-session
 
 ## Installation
 
@@ -67,7 +73,7 @@ http://localhost:3000
 
 ## Security Features
 
-- Passwords are stored as bcrypt hashes
-- Session-based authentication
-- SQL injection prevention using parameterized queries
-- Real-time password strength validation
+* Passwords are stored as bcrypt hashes
+* Session-based authentication
+* SQL injection prevention using parameterized queries
+* Real-time password strength validation
