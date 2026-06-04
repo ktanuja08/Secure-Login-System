@@ -71,4 +71,3 @@ http://localhost:3000
 - Session-based authentication
 - SQL injection prevention using parameterized queries
 - Real-time password strength validation
-
